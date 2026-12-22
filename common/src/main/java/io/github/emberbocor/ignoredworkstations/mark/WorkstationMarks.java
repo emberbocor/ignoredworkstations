@@ -22,6 +22,7 @@ import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.entity.ai.memory.MemoryModuleType;
 import net.minecraft.world.entity.ai.village.poi.PoiManager;
 import net.minecraft.world.entity.ai.village.poi.PoiType;
+import net.minecraft.world.entity.ai.village.poi.PoiTypeIds;
 import net.minecraft.world.entity.ai.village.poi.PoiTypes;
 import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.item.ItemStack;
@@ -32,9 +33,9 @@ import net.minecraft.world.level.block.state.BlockState;
 
 public final class WorkstationMarks {
     private static final Set<ResourceKey<PoiType>> JOB_SITES = Set.of(
-            PoiTypes.ARMORER, PoiTypes.BUTCHER, PoiTypes.CARTOGRAPHER, PoiTypes.CLERIC, PoiTypes.FARMER,
-            PoiTypes.FISHERMAN, PoiTypes.FLETCHER, PoiTypes.LEATHERWORKER, PoiTypes.LIBRARIAN, PoiTypes.MASON,
-            PoiTypes.SHEPHERD, PoiTypes.TOOLSMITH, PoiTypes.WEAPONSMITH);
+            PoiTypeIds.ARMORER, PoiTypeIds.BUTCHER, PoiTypeIds.CARTOGRAPHER, PoiTypeIds.CLERIC, PoiTypeIds.FARMER,
+            PoiTypeIds.FISHERMAN, PoiTypeIds.FLETCHER, PoiTypeIds.LEATHERWORKER, PoiTypeIds.LIBRARIAN, PoiTypeIds.MASON,
+            PoiTypeIds.SHEPHERD, PoiTypeIds.TOOLSMITH, PoiTypeIds.WEAPONSMITH);
 
     private WorkstationMarks() {
     }

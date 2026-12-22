@@ -33,11 +33,11 @@ Available for NeoForge, Forge and Fabric.
 
 | | NeoForge | Forge | Fabric |
 |---|---|---|---|
-| Minecraft | 26.3 | 26.3 | 26.3 |
-| Loader | NeoForge 26.3.0.0-beta or newer | Forge 66.0.0 or newer | Fabric Loader 0.18.2 or newer |
-| Jar | `ignoredworkstations-neoforge-26.3-<version>.jar` | `ignoredworkstations-forge-26.3-<version>.jar` | `ignoredworkstations-fabric-26.3-<version>.jar` |
+| Minecraft | 26.4 to 26.4.1 | 26.4 to 26.4.1 | 26.4 to 26.4.1 |
+| Loader | NeoForge 26.4.0.0-beta or newer | Forge 67.0.0 or newer | Fabric Loader 0.18.2 or newer |
+| Jar | `ignoredworkstations-neoforge-26.4-26.4.1-<version>.jar` | `ignoredworkstations-forge-26.4-26.4.1-<version>.jar` | `ignoredworkstations-fabric-26.4-26.4.1-<version>.jar` |
 
-On Minecraft 26.3, NeoForge and Forge are separate loaders that do not run each other's mods, so each has its own jar. Pick the jar that matches your server's loader. Fabric API is not needed.
+On Minecraft 26.4 to 26.4.1, NeoForge and Forge are separate loaders that do not run each other's mods, so each has its own jar. Pick the jar that matches your server's loader. Fabric API is not needed.
 
 ### Client and server
 
